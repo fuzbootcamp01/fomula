@@ -1,0 +1,78 @@
+{
+  "wheels": [
+    {
+      "id": "1",
+      "name": "Rolls-Royce A",
+      "image": "https://store.millermotorcars.com/cdn/shop/files/Untitled_125ef270-9789-49c0-9c30-4f828c4a9b4a.png?v=1718999660",
+      "sizes": [
+        "R17",
+        "R18",
+        "R19"
+      ],
+      "material": "Aluminum"
+    },
+    {
+      "id": "3",
+      "name": "Mercedes C",
+      "image": "https://customersolutions-media.mercedes-benz.com/medienbank_im/configurator_740x423/72503.png",
+      "sizes": [
+        "R19",
+        "R20",
+        "R21"
+      ],
+      "material": "Aluminum"
+    },
+    {
+      "id": "4",
+      "name": "Audi E",
+      "image": "https://d1lhv9gpjooyls.cloudfront.net/eyJvdXRwdXRGb3JtYXQiOiJqcGciLCJidWNrZXQiOiJ6YWxhLXByb2R1Y3Rpb24iLCJrZXkiOiJhY2NvdW50LTE5XC8xNjI3NTY1NjIzODQ4XzY4ODE1OVwvOTA0X0lQWkxfNE0wMDcxNDkxX19MVDdfRU5HXzAwMS14bC5qcGciLCJlZGl0cyI6eyJyb3RhdGUiOm51bGwsInJlc2l6ZSI6eyJoZWlnaHQiOjY0MCwid2lkdGgiOjY0MCwiZml0IjoiaW5zaWRlIiwiYmFja2dyb3VuZCI6eyJyIjoyNTUsImciOjI1NSwiYiI6MjU1LCJhbHBoYSI6MX19LCJmbGF0dGVuIjp7ImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOm51bGx9fX19",
+      "sizes": [
+        "R18",
+        "R19"
+      ],
+      "material": "Aluminum"
+    },
+    {
+      "id": "5",
+      "name": "Porsche G",
+      "image": "https://flat6motorsports.com/cdn/shop/files/992RSSpyderWheels_edited_2.jpg?v=1697133477",
+      "sizes": [
+        "R19",
+        "R20"
+      ],
+      "material": "Aluminum"
+    },
+    {
+      "id": "6",
+      "name": "BMW D",
+      "image": "https://r44performance.com/cdn/shop/products/Genuine-BMW-M-Performance-20-And-21-Inch-1000M-Matte-Black-Alloy-Wheels.jpg?v=1733831398",
+      "sizes": [
+        "R17",
+        "R18"
+      ],
+      "material": "Aluminum"
+    },
+    {
+      "id": "7",
+      "name": "Lexus F",
+      "image": "https://i.ebayimg.com/images/g/gWYAAOSwVOBk-lUx/s-l1200.jpg",
+      "sizes": [
+        "R20",
+        "R21",
+        "R22"
+      ],
+      "material": "Forged"
+    },
+    {
+      "id": "378c",
+      "name": "Lambargini",
+      "image": "https://projectkahn.com/cdn/shop/files/Lamborghini_Urus_Type_53_RS-Forged_Light_Alloy_Wheels.png?v=1746798520",
+      "sizes": [
+        "R17",
+        "R18",
+        "R19"
+      ],
+      "material": "Aliminium"
+    }
+  ]
+}

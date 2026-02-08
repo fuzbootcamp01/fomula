@@ -1,0 +1,258 @@
+.s_section {
+    padding: 40px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    span {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+    }
+
+    h2 {
+        color: #fff;
+        font-size: 2.5rem;
+    }
+
+    p {
+        color: #999999;
+    }
+}
+
+.container {
+    width: 95%;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+
+.wrap {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+    margin: 30px 0;
+
+    .card {
+        width: 100%;
+        border: 1px solid #262626;
+        background-color: #141414;
+        padding: 20px;
+        border-radius: 12px;
+        text-decoration: none;
+        overflow: hidden;
+        cursor: pointer;
+
+        &:hover {
+            .imgBox img {
+                transform: scale(1.1);
+            }
+        }
+
+        .imgBox {
+            overflow: hidden;
+            border-radius: 15px;
+        }
+
+        img {
+            width: 100%;
+            height: 300px;
+            object-fit: contain;
+            transition: transform 0.3s ease;
+            background-color: #fff;
+        }
+
+        h3 {
+            color: #fff;
+            padding: 10px;
+        }
+
+        span {
+            padding: 0 10px;
+            display: flex;
+            gap: 7px;
+        }
+
+        p {
+            color: gray;
+            font-size: 14px;
+        }
+    }
+
+}
+
+
+.filter {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+
+  button {
+    padding: 10px 22px;
+    border-radius: 30px;
+    background-color: transparent;
+    border: 1px solid #262626;
+    color: #999;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.25s ease;
+  }
+
+  .active {
+    background-color: #fff;
+    color: #000;
+    border-color: #fff;
+  }
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modalCard {
+  background: #141414;
+  border-radius: 16px;
+  padding: 25px;
+  width: 420px;
+  position: relative;
+  text-align: center;
+  animation: zoom 0.3s ease;
+}
+
+.modalCard img {
+  width: 100%;
+  height: 320px;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 12px;
+}
+
+.modalCard h3 {
+  color: #fff;
+  margin-top: 15px;
+}
+
+.modalCard p {
+  color: #aaa;
+  margin-top: 5px;
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+@keyframes zoom {
+  from {
+    transform: scale(0.85);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.input {
+  flex: 1;
+  background: #141414;
+  border: 1px solid #1f1f1f;
+  border-radius: 10px;
+  padding: 16px 18px;
+  width: 600px;
+  color: #fff;
+  font-size: 16px;
+}
+
+.sendBtn {
+  background: #ff2d2d;
+  border: none;
+  border-radius: 10px;
+  padding: 16px 26px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.checkboxBox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #b5b5b5;
+}
+
+.checkboxBox span {
+  color: #ff2d2d;
+}
+
+.middle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 0;
+  border-bottom: 1px solid #1e1e1e;
+}
+
+.logoBox img {
+  height: 40px;
+}
+
+.nav {
+  display: flex;
+  gap: 28px;
+}
+
+.nav a {
+  color: #d9d9d9;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.nav a:hover {
+  color: #fff;
+}
+
+
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 25px;
+  font-size: 14px;
+  color: #9a9a9a;
+}
+
+.socials {
+  display: flex;
+  gap: 14px;
+}
+
+.socials img {
+  background: #fff;
+  width: 37px;         
+  height: 37px;        
+  border-radius: 50%;   
+  padding: 10px;     
+  object-fit: contain; 
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.3s, box-shadow 0.3s; 
+}
+
+.socials img:hover {
+  transform: scale(1.1);          
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3); 
+}

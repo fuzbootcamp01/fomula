@@ -1,0 +1,34 @@
+
+.wrap{
+    height: 50dvh;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    input{
+        width: 25%;
+        height: 45px;
+        border-radius: 7px;
+        background-color: #333;
+        padding-left: 20px;
+        font-size: 20px;
+        color: #fff;
+    }
+    h1{
+        color: red;
+        font-size: 1.17em;
+    }
+    button{
+        width: 200px;
+        height: 40px;
+        border-radius: 5px;
+        font-size: 20px;
+        cursor: pointer;
+        background-color: #FFF;
+    }
+    img{
+        width: 150px;
+
+    }
+}
